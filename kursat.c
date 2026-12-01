@@ -1,0 +1,1 @@
+kursat yazıyor
